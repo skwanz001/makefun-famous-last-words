@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: Famous Last Words Before Prod Breaks (u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01) — a small program that writes ONE line: the thing an AI coding agent says in the instant before it breaks production. Line capped at 140 characters, English, judged pairwise by a veteran staff engineer + tech comedy editor.
